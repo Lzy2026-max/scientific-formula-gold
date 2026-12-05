@@ -1,0 +1,40 @@
+{
+  "release_date": "2026-12-06",
+  "core_stage_counts": {
+    "candidate identification": 565,
+    "none": 488,
+    "formula tree": 539,
+    "OCR": 223,
+    "region completeness": 400,
+    "duplicate": 3,
+    "target scope": 26,
+    "M-labels": 45
+  },
+  "core_six_bin_counts": {
+    "none": 488,
+    "formula_tree": 539,
+    "candidate_identification": 565,
+    "region_completeness": 400,
+    "ocr": 223,
+    "m_labels_and_other": 74
+  },
+  "core_scope_eligible_none": 485,
+  "silver_diagnostic_counts": {
+    "Formula tree": 551,
+    "OCR": 166,
+    "M labels": 75
+  },
+  "counts": {
+    "books": 30,
+    "pages": 22004,
+    "formula_records": 31482,
+    "formula_trees": 30067,
+    "core": 2289,
+    "gold": 411,
+    "silver": 792
+  },
+  "Gold_current_pending": 0,
+  "stage_comparison_changed": 170,
+  "package_revision": "1.0.1",
+  "record_doi": "10.5281/zenodo.24425239"
+}
