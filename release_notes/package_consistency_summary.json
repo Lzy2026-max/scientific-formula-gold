@@ -1,0 +1,201 @@
+{
+  "silver_machine_parse_mode_corrections": 84,
+  "controlled_gold_cohorts": 6,
+  "controlled_silver_review_methods": 5,
+  "canonical_silver_source_titles": 22,
+  "trailing_backslash_repairs": [
+    {
+      "table": "gold",
+      "review_id": "Q2158",
+      "formula_id": "EBOOKF_0aac69a6c837bbcab085934c",
+      "before": "\\sqrt{1+x}=1+a_{1}x+a_{2}x^{2}+\\cdots\\",
+      "after": "\\sqrt{1+x}=1+a_{1}x+a_{2}x^{2}+\\cdots"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2216",
+      "formula_id": "EBOOKF_d56a8d2f0980274450a1e805",
+      "before": "f(B)=\\,\\frac{1}{\\pi(1+B^{2})}\\,\\",
+      "after": "f(B)=\\,\\frac{1}{\\pi(1+B^{2})}\\,"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2220",
+      "formula_id": "EBOOKF_0f837b3e836a6447d8d5ca48",
+      "before": "S_{n}\\,=\\,S_{n-1}\\,+\\,X_{n}\\,\\,\\",
+      "after": "S_{n}\\,=\\,S_{n-1}\\,+\\,X_{n}\\,\\,"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2175",
+      "formula_id": "EBOOKF_c82d47a8f7f72ccc0fdb2121",
+      "before": "x=\\frac{j\\,-\\,n p}{\\sqrt{n p q}}\\,\\",
+      "after": "x=\\frac{j\\,-\\,n p}{\\sqrt{n p q}}\\,"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q0735",
+      "formula_id": "EBOOKF_d31b33915422e2d61b795b16",
+      "before": "-1\\,=\\,(q_{1}\\,-\\,q_{0})M\\",
+      "after": "-1\\,=\\,(q_{1}\\,-\\,q_{0})M"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2277",
+      "formula_id": "EBOOKF_1ea137fa891ad7a0fef47184",
+      "before": "x=x_{0}+\\lambda_{1}b_{1}+\\dots+\\lambda_{k}b_{k}\\",
+      "after": "x=x_{0}+\\lambda_{1}b_{1}+\\dots+\\lambda_{k}b_{k}"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2248",
+      "formula_id": "EBOOKF_c2f57e26b5fffe6c4c138831",
+      "before": "A x=\\lambda x\\",
+      "after": "A x=\\lambda x"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2208",
+      "formula_id": "EBOOKF_5766918be51626be38abb3be",
+      "before": "\\quad f(x)=\\,2x+1\\",
+      "after": "\\quad f(x)=\\,2x+1"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2251",
+      "formula_id": "EBOOKF_cea10b7b8b36a45913751d58",
+      "before": "f=A x\\",
+      "after": "f=A x"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2237",
+      "formula_id": "EBOOKF_9c6726c8284a10439964d11a",
+      "before": "c=a+b\\",
+      "after": "c=a+b"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2238",
+      "formula_id": "EBOOKF_820e4bb0cd16fadbd4ff24ba",
+      "before": "f=d+e\\",
+      "after": "f=d+e"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2217",
+      "formula_id": "EBOOKF_d5e95e02a500e88de66fdc61",
+      "before": "f(x)={\\frac{1}{1+\\exp(-x)}}\\",
+      "after": "f(x)={\\frac{1}{1+\\exp(-x)}}"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2178",
+      "formula_id": "EBOOKF_b726a00fb5ec10dbd59efa9f",
+      "before": "f(x)=\\exp(-\\frac{1}{2\\sigma^{2}}(x-\\mu)^{2})\\",
+      "after": "f(x)=\\exp(-\\frac{1}{2\\sigma^{2}}(x-\\mu)^{2})"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2166",
+      "formula_id": "EBOOKF_8df0c06e5748d850c20ae221",
+      "before": "f(t)=\\sin(\\log(t^{\\top}\\,t))\\",
+      "after": "f(t)=\\sin(\\log(t^{\\top}\\,t))"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2239",
+      "formula_id": "EBOOKF_fc2daf7d63e767eb04af60c2",
+      "before": "z=A x+b\\",
+      "after": "z=A x+b"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2240",
+      "formula_id": "EBOOKF_126c2c7aba2673226925263b",
+      "before": "y=A x+b+w\\",
+      "after": "y=A x+b+w"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2243",
+      "formula_id": "EBOOKF_3d32e05674d47e042ad353cb",
+      "before": "y=f(x)+\\epsilon\\",
+      "after": "y=f(x)+\\epsilon"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2232",
+      "formula_id": "EBOOKF_a46fb6fbdf6bf8ff263c4e9e",
+      "before": "(x-\\mu)^{\\top}\\Sigma(x-\\mu)+\\mathrm{const}_{2}\\",
+      "after": "(x-\\mu)^{\\top}\\Sigma(x-\\mu)+\\mathrm{const}_{2}"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2254",
+      "formula_id": "EBOOKF_9674145a4ba410a6bbbd8e97",
+      "before": "S b_{1}=\\lambda_{1}b_{1}\\",
+      "after": "S b_{1}=\\lambda_{1}b_{1}"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2235",
+      "formula_id": "EBOOKF_8582aaa0803fdd67a2409c2f",
+      "before": "{\\cal S}=T\\Lambda T^{-1}\\",
+      "after": "{\\cal S}=T\\Lambda T^{-1}"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2180",
+      "formula_id": "EBOOKF_e386eaeebaacd024fbb4e1b2",
+      "before": "f(\\mathbf{x})={\\frac{1}{2}}\\mathbf{x}^{\\mathsf{T}}\\mathbf{Q}\\mathbf{x}+\\mathbf{c}^{\\mathsf{T}}\\mathbf{x}+b\\",
+      "after": "f(\\mathbf{x})={\\frac{1}{2}}\\mathbf{x}^{\\mathsf{T}}\\mathbf{Q}\\mathbf{x}+\\mathbf{c}^{\\mathsf{T}}\\mathbf{x}+b"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2206",
+      "formula_id": "EBOOKF_5535755faa55e936f2c7a94b",
+      "before": "\\ddot{y}+(x^{2}+y^{2})^{-3/2}y=0\\",
+      "after": "\\ddot{y}+(x^{2}+y^{2})^{-3/2}y=0"
+    },
+    {
+      "table": "gold",
+      "review_id": "Q2265",
+      "formula_id": "EBOOKF_e2dc99b8f83935154d834c48",
+      "before": "A=1-i C\\sin p-2C^{2}\\sin^{2}(p/2)\\",
+      "after": "A=1-i C\\sin p-2C^{2}\\sin^{2}(p/2)"
+    },
+    {
+      "table": "silver",
+      "review_id": "Q0937",
+      "formula_id": "EBOOKF_de08f16f376af0d9e57d2a48",
+      "before": "\\hat{S}b_{m}\\,=\\,s^{S}b_{m}\\,=\\,\\lambda_{m}b_{m}\\",
+      "after": "\\hat{S}b_{m}\\,=\\,s^{S}b_{m}\\,=\\,\\lambda_{m}b_{m}"
+    },
+    {
+      "table": "silver",
+      "review_id": "Q1015",
+      "formula_id": "EBOOKF_5b5eabe608003df20f064118",
+      "before": "r_{k}:=\\left[r_{1k},\\ldots,r_{N k}\\right]^{\\top}/N_{k}\\",
+      "after": "r_{k}:=\\left[r_{1k},\\ldots,r_{N k}\\right]^{\\top}/N_{k}"
+    }
+  ],
+  "ocr_artifact_records": 179,
+  "double_bracket_artifact_records": 177,
+  "frozen_passed_records_with_artifact": 10,
+  "primary_class_counts": {
+    "M01": 287,
+    "M02": 252,
+    "M03": 9,
+    "M04": 28,
+    "M05": 16,
+    "M06": 26,
+    "M07": 33,
+    "M08": 7,
+    "M09": 55,
+    "M10": 47,
+    "M11": 100,
+    "M12": 1429
+  },
+  "original_paths_preserved_as_execution_provenance": true
+}

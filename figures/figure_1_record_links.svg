@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2460" height="1320"><rect width="100%" height="100%" fill="white"/>
+<rect x="20" y="100" width="680" height="1140" rx="15" fill="#F4F7F9" stroke="#F4F7F9" stroke-width="3"/>
+<rect x="740" y="100" width="750" height="1140" rx="15" fill="#F4F7F9" stroke="#F4F7F9" stroke-width="3"/>
+<rect x="1530" y="100" width="910" height="1140" rx="15" fill="#F4F7F9" stroke="#F4F7F9" stroke-width="3"/>
+<text x="360" y="68" text-anchor="middle" font-family="Arial" font-size="38" font-weight="700" fill="#243340">SOURCE</text>
+<text x="1115" y="68" text-anchor="middle" font-family="Arial" font-size="38" font-weight="700" fill="#243340">MACHINE CONSTRUCTION</text>
+<text x="1985" y="68" text-anchor="middle" font-family="Arial" font-size="38" font-weight="700" fill="#243340">LINKED RECORDS</text>
+<rect x="70" y="380" width="580" height="400" rx="15" fill="#E9F2F5" stroke="#A9BEC9" stroke-width="3"/>
+<text x="360" y="472" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#243340">30 textbooks and monographs</text>
+<text x="360" y="568" text-anchor="middle" font-family="Arial" font-size="48" font-weight="700" fill="#243340">22,004 pages</text>
+<text x="360" y="651" text-anchor="middle" font-family="Arial" font-size="31" font-weight="400" fill="#243340">PDF SHA-256 · page · bbox</text>
+<rect x="805" y="150" width="620" height="160" rx="15" fill="#FFFFFF" stroke="#A9BEC9" stroke-width="3"/>
+<text x="1115" y="210" text-anchor="middle" font-family="Arial" font-size="33" font-weight="700" fill="#243340">Candidate detection</text>
+<text x="1115" y="280" text-anchor="middle" font-family="Arial" font-size="45" font-weight="700" fill="#243340">90,388</text>
+<polyline points="1115,310 1115,380" fill="none" stroke="#526571" stroke-width="5"/>
+<polygon points="1115,380 1105,362 1125,362" fill="#526571"/>
+<rect x="805" y="380" width="620" height="160" rx="15" fill="#FFFFFF" stroke="#A9BEC9" stroke-width="3"/>
+<text x="1115" y="440" text-anchor="middle" font-family="Arial" font-size="33" font-weight="700" fill="#243340">Screening and OCR</text>
+<text x="1115" y="510" text-anchor="middle" font-family="Arial" font-size="45" font-weight="700" fill="#243340">31,482</text>
+<polyline points="1115,540 1115,610" fill="none" stroke="#526571" stroke-width="5"/>
+<polygon points="1115,610 1105,592 1125,592" fill="#526571"/>
+<rect x="805" y="610" width="620" height="160" rx="15" fill="#FFFFFF" stroke="#A9BEC9" stroke-width="3"/>
+<text x="1115" y="670" text-anchor="middle" font-family="Arial" font-size="33" font-weight="700" fill="#243340">Tree construction</text>
+<text x="1115" y="740" text-anchor="middle" font-family="Arial" font-size="45" font-weight="700" fill="#243340">30,067</text>
+<polyline points="1115,770 1115,840" fill="none" stroke="#526571" stroke-width="5"/>
+<polygon points="1115,840 1105,822 1125,822" fill="#526571"/>
+<rect x="805" y="840" width="620" height="160" rx="15" fill="#FFFFFF" stroke="#A9BEC9" stroke-width="3"/>
+<text x="1115" y="900" text-anchor="middle" font-family="Arial" font-size="33" font-weight="700" fill="#243340">Quality checks and M rules</text>
+<text x="1115" y="970" text-anchor="middle" font-family="Arial" font-size="45" font-weight="700" fill="#243340">2,289</text>
+<polyline points="650,490 760,490 760,230 805,230" fill="none" stroke="#526571" stroke-width="5"/>
+<polygon points="805,230 787,220 787,240" fill="#526571"/>
+<rect x="1620" y="560" width="740" height="160" rx="15" fill="#EAF2ED" stroke="#ACC8B7" stroke-width="3"/>
+<text x="1990" y="623" text-anchor="middle" font-family="Arial" font-size="36" font-weight="700" fill="#243340">Machine tree records</text>
+<text x="1990" y="690" text-anchor="middle" font-family="Arial" font-size="40" font-weight="700" fill="#243340">30,067</text>
+<polyline points="1425,690 1510,690 1510,640 1620,640" fill="none" stroke="#526571" stroke-width="5"/>
+<polygon points="1620,640 1602,630 1602,650" fill="#526571"/>
+<rect x="1620" y="800" width="740" height="150" rx="15" fill="#F0ECF8" stroke="#C5B7DF" stroke-width="3"/>
+<text x="1990" y="862" text-anchor="middle" font-family="Arial" font-size="39" font-weight="700" fill="#243340">Gold: 411</text>
+<text x="1990" y="915" text-anchor="middle" font-family="Arial" font-size="30" font-weight="400" fill="#243340">All linked to core records</text>
+<polyline points="1425,920 1510,920 1510,875 1620,875" fill="none" stroke="#526571" stroke-width="5"/>
+<polygon points="1620,875 1602,865 1602,885" fill="#526571"/>
+<rect x="1620" y="1010" width="740" height="160" rx="15" fill="#F0ECF8" stroke="#C5B7DF" stroke-width="3"/>
+<text x="1990" y="1072" text-anchor="middle" font-family="Arial" font-size="39" font-weight="700" fill="#243340">Silver: 792</text>
+<text x="1990" y="1128" text-anchor="middle" font-family="Arial" font-size="30" font-weight="400" fill="#243340">736 core and 56 outside core</text>
+<polyline points="1425,735 1480,735 1480,1090 1620,1090" fill="none" stroke="#526571" stroke-width="5"/>
+<polygon points="1620,1090 1602,1080 1602,1100" fill="#526571"/>
+<text x="1230" y="1299" text-anchor="middle" font-family="Arial" font-size="29" font-weight="400" fill="#243340">Formula identifiers connect the machine outputs, source locations and review evidence.</text>
+</svg>

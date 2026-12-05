@@ -1,0 +1,68 @@
+{
+  "mapping": {
+    "　": " ",
+    "（": "(",
+    "）": ")",
+    "、": ", ",
+    "，": ", ",
+    "；": "; ",
+    "：": ": ",
+    "。": ". ",
+    "！": "!",
+    "？": "?",
+    "「": "“",
+    "」": "”",
+    "【": "[",
+    "】": "]"
+  },
+  "current_prose_field_counts": {
+    "gold": {
+      "human_structure_note": 2
+    },
+    "silver": {
+      "machine_record_note": 6,
+      "m_label_adjudication": 1
+    },
+    "core": {
+      "review_note_en": 80
+    }
+  },
+  "display_file_counts": {
+    "machine_run/cluster_records.csv": {
+      "hierarchy_path": 2131,
+      "separability_layer": 2131,
+      "fine_signature": 2131,
+      "stable_cluster_after_pruning": 1346,
+      "hierarchy_level_3": 2131,
+      "middle_cluster": 2131,
+      "detail_layer": 477
+    },
+    "machine_run/low_frequency_patterns.csv": {
+      "fine_signature": 522
+    },
+    "machine_run/representative_examples.csv": {
+      "fine_signature": 32,
+      "middle_cluster": 32
+    },
+    "localization/fine_signature_crosswalk.csv": {
+      "english_signature": 599
+    },
+    "machine_run/formula_trees.jsonl": {
+      "matched_templates": 2165
+    }
+  },
+  "fine_signature_mapping_injective": true,
+  "signature_count": 741,
+  "raw_data_exclusions": [
+    "formula_latex",
+    "ocr_variant_latex",
+    "raw_text",
+    "normalized",
+    "main_expression_latex",
+    "tree_preorder",
+    "analysis_target_preorder",
+    "frozen_* fields",
+    "source paths"
+  ],
+  "historical_log_values": "before values in correction logs preserve exact historical spelling and punctuation; they are not current display vocabulary."
+}

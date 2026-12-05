@@ -1,0 +1,9 @@
+original_archive_member_percent_encoded,submission_member
+README_%E4%B8%8A%E4%BC%A0%E8%AF%B4%E6%98%8E.md,release_notes/github_release_upload_notes.md
+%E4%BB%A3%E8%A1%A8%E6%A1%88%E4%BE%8B%E5%9B%BE%E7%89%87%E6%B8%85%E5%8D%95.csv,machine_run/representative_example_image_manifest.csv
+%E7%94%B5%E5%AD%90%E4%B9%A630%E6%9C%ACOCR%E5%89%8D%E6%8B%92%E7%BB%9D%E5%80%99%E9%80%89%E5%AE%A1%E8%AE%A1%E6%B8%85%E5%8D%95.csv,machine_run/ebook30_pre_ocr_rejected_candidates.csv
+%E7%94%B5%E5%AD%90%E4%B9%A630%E6%9C%AC%E5%AE%9E%E9%AA%8C%E6%91%98%E8%A6%81.json,machine_run/ebook30_run_summary.json
+%E7%94%B5%E5%AD%90%E4%B9%A630%E6%9C%AC%E5%AE%9E%E9%AA%8C%E7%BB%93%E6%9E%9C%E8%AF%B4%E6%98%8E.md,machine_run/ebook30_results_notes.md
+%E7%94%B5%E5%AD%90%E4%B9%A630%E6%9C%AC%E6%9D%A5%E6%BA%90%E7%9B%AE%E5%BD%95.csv,machine_run/ebook30_source_catalog.csv
+%E7%94%B5%E5%AD%90%E4%B9%A630%E6%9C%AC%E9%80%90%E4%B9%A6%E7%BB%93%E6%9E%9C%E6%B1%87%E6%80%BB.csv,machine_run/ebook30_per_book_summary.csv
+%E7%94%B5%E5%AD%90%E4%B9%A630%E6%9C%AC%E9%80%90%E9%A1%B5%E5%80%99%E9%80%89%E7%BB%9F%E8%AE%A1.csv,machine_run/ebook30_per_page_candidate_counts.csv

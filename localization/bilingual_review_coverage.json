@@ -1,0 +1,14 @@
+{
+  "records": 3492,
+  "fields": 7873,
+  "missing_fields": 0,
+  "duplicate_fields": 0,
+  "translation_scope": "All 7,101 assigned primary free-text fields plus all 772 leaf fields in Gold human_m_node_witness. Workbook secondary evidence, display vocabulary and documentation are checked separately.",
+  "method": "AI-assisted bilingual editing against archived author-provided Chinese evidence; no new independent human source-page review is claimed.",
+  "status": "complete_for_listed_evidence_fields",
+  "primary_free_text_fields": 7101,
+  "nested_witness_fields": 772,
+  "nested_witness_fields_with_chinese_source": 339,
+  "nested_review_corrected_fields": 173,
+  "record_doi": "10.5281/zenodo.24425239"
+}

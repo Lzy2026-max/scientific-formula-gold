@@ -1,0 +1,31 @@
+{
+  "label": "English publication revision",
+  "revision_date": "2026-12-06",
+  "frozen_run_id": "ebook30_ocrseed_v2_seed2026081001",
+  "original_archives_sha256": {
+    "github_main.zip": "76183f37973e2f1b9f05987ef2d0c129d1269a7667213d64e5f371ca08a1c4d7",
+    "zenodo_full_run_ebook30_ocrseed_v2_seed2026081001_2026-11-16.zip": "6d5b7228e1d490d37fc0da5f257bc414e077000c1c70f778bcf5f97368c5b574",
+    "zenodo_scientific_formula_dataset_gold411_silver792_core_review_2289_2026-11-23.zip": "ea3ef5506bbbf052e49fdc2adb3a3c638280e74d8f9a328943461e0432007cdb"
+  },
+  "initial_translation_method": "Argos Translate Chinese to English 1.9",
+  "current_evidence_editing": "AI-assisted bilingual review against archived author-provided Chinese evidence, followed by consistency and quoted-mathematics checks.",
+  "coverage": "bilingual_review_coverage.json",
+  "finalization_changes": "../release_notes/finalization_changes.jsonl",
+  "current_statistics": "../release_statistics.json",
+  "crosswalks": [
+    "field_name_crosswalk.csv",
+    "file_name_crosswalk.csv",
+    "fine_signature_crosswalk.csv",
+    "controlled_vocabulary_crosswalk.csv"
+  ],
+  "frozen_code_distribution": "Separate byte-identical ocrseed_v2_code.tar.gz asset",
+  "source_pdf_distribution": false,
+  "source_images": "Existing cropped screenshots listed in ../screenshots/manifest.csv",
+  "review_attribution": "Original human reviewer identities, signatures and dates are preserved. Bilingual editing is separate from source-page review.",
+  "record_doi": "10.5281/zenodo.24425239",
+  "package_revision": "1.0.1",
+  "update_mode": "replacement_files_for_existing_record",
+  "original_review_evidence": "Chinese input review records are retained by the curator; the distributed evidence fields are English. Input archive hashes record the materials used for bilingual editing.",
+  "punctuation_normalization": "English prose, display vocabulary and signature crosswalks are normalized together; raw OCR, trees and source paths are preserved.",
+  "controlled_vocabulary_crosswalk": "controlled_vocabulary_crosswalk.csv"
+}

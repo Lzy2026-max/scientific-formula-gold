@@ -1,0 +1,11 @@
+﻿panel,category,records,denominator,percent
+a,Candidate identification,565,2289,24.7
+a,Formula tree,539,2289,23.5
+a,Region completeness,400,2289,17.5
+a,OCR,223,2289,9.7
+a,M labels and other,74,2289,3.2
+a,None identified,488,2289,21.3
+b,Formula tree,551,792,69.6
+b,OCR,166,792,21.0
+b,M labels,75,792,9.5
+b,Not localized,0,792,0.0
