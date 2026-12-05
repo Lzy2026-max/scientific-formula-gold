@@ -1,0 +1,64 @@
+{
+  "release": "core_review_final_2026-12-06",
+  "source_run_id": "ebook30_ocrseed_v2_seed2026081001",
+  "total": 2289,
+  "distinct_formula_ids": 2289,
+  "books": 26,
+  "book_page_pairs": 1576,
+  "composition": {
+    "signed_2026-11-15": 1812,
+    "queue_blank_backfill_2026-11-23": 231,
+    "core_only_added_2026-11-23": 246
+  },
+  "signed": "all 2,289 records signed by Lzy; 1,812 on 2026-11-12 to 2026-11-15, 477 on 2026-11-23",
+  "first_failure_stage": {
+    "candidate identification": 565,
+    "none": 488,
+    "formula tree": 539,
+    "OCR": 223,
+    "region completeness": 400,
+    "duplicate": 3,
+    "target scope": 26,
+    "M-labels": 45
+  },
+  "item_review_2026_11_23": {
+    "records": 477,
+    "changed": 109,
+    "unchanged": 368,
+    "confidence_high": 440,
+    "confidence_medium": 37
+  },
+  "scope_rulings": {
+    "Q0173": "table cell constant (TABLE 12.3); no error, excluded from dataset scope",
+    "Q0284": "table cell constant (TABLE 16.3); no error, excluded from dataset scope",
+    "Q2510": "figure annotation M/(6d); no error, excluded from dataset scope; the machine transcription reads lambda for M",
+    "Q2520": "English quantifier 'for all real' in the tree; not counted as a tree error; no error, included in dataset scope"
+  },
+  "cross_set_note": "The pool covers the whole frozen core layer, so it contains all 411 Gold records and 736 of the 792 Silver records. The remaining 56 Silver records are outside the frozen core layer and do not appear in this pool. Counts describe this directed-review pool and are not a denominator for overall accuracy.",
+  "language": "English evidence with source-aligned bilingual review; original human review attribution is retained.",
+  "integrity": "2,289 unique formula identifiers. Final raw stages and six-bin totals are computed from the current JSONL. Original reviewer identity/date/signature fields preserve review attribution.",
+  "sampling_note": "Directed review of the frozen core layer, not a random sample. Source PDFs and full-page images are not distributed. Selected cropped screenshots are listed in screenshots/manifest.csv.",
+  "overlap_counts": {
+    "gold_411": 411,
+    "silver_792": 736,
+    "silver_outside_pool": 56
+  },
+  "english_submission_copy": {
+    "notes": "English publication revision for replacement in the existing dataset record. Original run fingerprints identify original machine artifacts; current package hashes identify the distributed revision.",
+    "deposit": "https://doi.org/10.5281/zenodo.24425239"
+  },
+  "six_bin_counts": {
+    "none": 488,
+    "formula_tree": 539,
+    "candidate_identification": 565,
+    "region_completeness": 400,
+    "ocr": 223,
+    "m_labels_and_other": 74
+  },
+  "scope_eligible_none": 485,
+  "finalization_log": "release_notes/finalization_changes.jsonl",
+  "release_current_date": "2026-12-06",
+  "current_outcome_reconciliation": "Gold accepted adjudications, explicit final Silver label verdicts and five screenshot-supported diagnostic corrections are applied to current outcome fields; initial_failure_stage is retained as history.",
+  "record_doi": "10.5281/zenodo.24425239",
+  "package_revision": "1.0.1"
+}

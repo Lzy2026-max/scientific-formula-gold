@@ -1,0 +1,71 @@
+{
+  "version": "silver792_publication_2026-12-06",
+  "format": "JSON Lines UTF-8",
+  "record_count": 792,
+  "unique_key": "formula_id",
+  "id_note": "review_id is the review sequence number and Q the machine candidate queue number; formula_id is the formula unique key, matching machine_formula_records.jsonl and machine_formula_trees.jsonl across files",
+  "source_file": "source PDF filename; the source PDF is not distributed",
+  "source_pdf_sha256": "Content SHA-256 identifying the exact input PDF; this is not an edition identifier or a download route.",
+  "pdf_page_1based": "PDF page number, 1-based",
+  "candidate_number": "candidate formula sequence number within the page",
+  "bbox_200dpi_px": "page detection box [x0,y0,x1,y1], 200dpi pixel coordinates",
+  "locator": "locator string of the form filename#page=…#candidate=…#bbox=…",
+  "human_transcription_latex": "human LaTeX transcription checked symbol by symbol against the page",
+  "latex": "Curated reference expression associated with tree_preorder; evaluate against its recorded verification basis.",
+  "tree_preorder": "Curated reference tree. Its use is controlled by tree_verdict, tree_verdict_basis, usable_for_train and usable_for_eval; broken or unsupported trees are retained for diagnosis.",
+  "m_labels": "final M structural-pattern label set (M01–M12), sorted and deduplicated",
+  "m_labels_status": "Legacy structural-pattern enum: defect means at least one M01–M12 pattern is present; no_defect means an empty label set on a faithful tree; tree_unsound means the tree is not a usable target. The enum does not encode whether the machine output is erroneous.",
+  "m_labels_origin": "human_verdict=labels adjudicated by the reviewer record by record; tree_rule_derivation=labels recorded by the reviewer during tree-level verification against the M01–M12 structural rules",
+  "m_label_adjudication": "English translation of the available M-label adjudication note.",
+  "parse_mode": "standard=standard parsing; safe_relaxed=relaxed parsing that still preserves structure; lossy_heuristic=heuristic parsing (always loses information, never enters the usable set)",
+  "parse_fidelity": "parse fidelity gate result: passed / failed / unsupported",
+  "tree_verdict": "faithful=final tree faithful; faithful_source_merged=faithful but the source itself writes the symbols adjacent; broken=final tree still loses structure; excluded_engine_gap=engine lacks a node and cannot produce a faithful tree",
+  "loss_kinds": "structural loss type codes; non-empty when tree_verdict is broken or faithful_source_merged",
+  "tree_verdict_basis": "basis for the tree verdict: human_page=page-level item-by-item verification; tree_review=tree-level re-inspection; gate_replay=canonical rewrite then item-by-item check; rule_check=structural-rule item-by-item check; engine_gap=engine-gap verification",
+  "usable_for_train": "final tree and labels usable as training data",
+  "usable_for_eval": "final tree usable as an evaluation reference; a target-quality flag, not a held-out split; all eval records are also in the train set; `splits/` provides a disjoint train/test partition",
+  "machine_ocr_latex": "machine OCR LaTeX from the frozen run (before repair)",
+  "machine_tree_preorder": "machine formula tree from the frozen run (before repair)",
+  "machine_m_labels": "M-labels assigned by the frozen engine on the machine tree (before repair)",
+  "machine_tree_fidelity_status": "tree-fidelity gate result of the frozen engine itself",
+  "defect_locus": "Recorded diagnostic category (Formula tree, OCR or M labels). Some reviewed label cases conclude that the machine labels are correct. Read the final diagnostic note and adjudication; category membership alone is not a confirmed-error flag.",
+  "engine_gap_kind": "category of the missing engine node; empty string means no engine gap",
+  "final_status": "usable=usable for training and evaluation; train_only=training only; tree_distorted=tree distortion; engine_gap=engine gap",
+  "text_changed": "whether the final text differs from the machine OCR",
+  "machine_record_note": "Current English diagnostic note about frozen machine output, with superseded source assertions resolved where existing final adjudications or screenshots establish the correction.",
+  "tree_duplicate_group": "group number DT01–DT11 when the same final formula tree occurs in multiple records; empty string means the tree is unique",
+  "reviewer": "reviewer",
+  "review_date": "review date",
+  "review_method": {
+    "type": "string",
+    "enum": [
+      "Single-reviewer node-by-node tree verification (tree-level evidence); no independent cross-review.",
+      "Single-reviewer parser-gap verification by direct comparison of transcription and tree; no independent cross-review.",
+      "Single-reviewer structural-pattern verification against text, trees and M labels; no independent cross-review.",
+      "Single-reviewer verification after canonical rewriting; no independent cross-review.",
+      "Single-reviewer verification of source page, region, OCR, tree and M labels; no independent cross-review."
+    ],
+    "meaning": "Canonical English category for the original single-reviewer verification route.",
+    "crosswalk": "../localization/controlled_vocabulary_crosswalk.csv"
+  },
+  "source_run_id": "frozen run ID",
+  "engine_sha256": "SHA-256 of the frozen engine file used for parsing and labeling",
+  "formula_id": "formula unique key; matches machine_formula_records.jsonl and machine_formula_trees.jsonl, and never collides with a Gold formula_id",
+  "review_id": "review sequence number; R for the initial batch, Q for the machine core candidate queue",
+  "source_id": "book identifier; matches book_id in the source catalogue",
+  "source_title": "book title as recorded in the source catalogue",
+  "source_title_en": "Canonical English source title, one value per source_id; source_title preserves the originally recorded title.",
+  "deprecated_fields": {
+    "m_labels_status": {
+      "deprecated": true,
+      "reason": "Legacy defect/no_defect names describe structural-pattern presence, not machine-error presence.",
+      "use_instead": "Interpret m_labels together with tree_verdict, final_status and the recorded adjudication."
+    }
+  },
+  "machine_formula_trees_columns": {
+    "parse_mode": "Frozen machine parse mode restored from machine_run/formula_trees.jsonl.",
+    "tree_preorder": "Frozen machine tree.",
+    "tree_preorder_final": "Curated tree from silver_records.jsonl; this is not a second frozen tree.",
+    "fidelity_status": "Frozen tree_fidelity_status, not the curated parse_fidelity."
+  }
+}
