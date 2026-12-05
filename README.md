@@ -15,7 +15,7 @@ This dataset organizes formulas from 30 textbooks and monographs as expression t
 
 ## Start here
 
-Run `python reuse_example.py` from this directory. It selects the 1,035 M01 core records and joins them to their full trees. `source_catalog.csv` connects source identifiers to canonical book names and archived PDF fingerprints. Source PDFs are not distributed.
+Download `textbook_formula_trees_v1.0.1.zip` from the GitHub Release assets and extract the complete archive. Open a terminal in the extracted directory and run `python reuse_example.py`. The example selects 1,035 M01 core records and joins them to their full trees. It requires the `machine_run/` files included in the archive. `source_catalog.csv` connects source identifiers to canonical book names and archived PDF fingerprints. Source PDFs are not distributed.
 
 Silver contains 325 evaluation-reference records and 26 additional training-only records. The 351/325 eligibility files overlap. For a disjoint experiment use `silver_train_heldout_283.jsonl` and `silver_test_heldout_68.jsonl`. The remaining 109 `tree_distorted` and 332 `engine_gap` records support diagnosis.
 
